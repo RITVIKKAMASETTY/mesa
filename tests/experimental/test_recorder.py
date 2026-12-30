@@ -21,10 +21,9 @@ import pyarrow.parquet as pq
 import pytest
 
 from mesa.agent import Agent
+from mesa.experimental.data_collection import AgentColumn, BaseState
 from mesa.model import Model
 from mesa.recording import (
-    AgentColumn,
-    BaseState,
     JSONRecorder,
     ParquetRecorder,
     Recorder,

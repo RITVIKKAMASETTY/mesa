@@ -14,15 +14,17 @@ import pytest
 from conftest import _DummyModel
 
 from mesa import Model
-from mesa.scenarios import (
+from mesa.experimental.scenarios import (
     DiskStore,
+    ScenarioDataMissingException,
+    resume_scenarios,
+)
+from mesa.scenarios import (
     FailureOrigin,
     InMemoryStore,
     RunConfiguration,
     Scenario,
-    ScenarioDataMissingException,
     TooManyFailuresException,
-    resume_scenarios,
     run_scenarios,
     store_metadata,
 )

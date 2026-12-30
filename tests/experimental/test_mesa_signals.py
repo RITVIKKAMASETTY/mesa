@@ -16,17 +16,19 @@ import numpy as np
 import pytest
 
 from mesa import Agent, Model
+from mesa.experimental.mesa_signals import (
+    ListSignals,
+    ObservableList,
+    computed_property,
+)
 from mesa.experimental.meta_agents import MetaAgents
 from mesa.signals import (
     ALL,
     HasEmitters,
-    ListSignals,
     ModelSignals,
     Observable,
-    ObservableList,
     ObservableSignals,
     SignalType,
-    computed_property,
     core,
     emit,
     signal_types,

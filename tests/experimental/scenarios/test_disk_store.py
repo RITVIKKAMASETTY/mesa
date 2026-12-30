@@ -14,8 +14,8 @@ import pyarrow.ipc
 import pytest
 from conftest import _ConditionalConfig, _DummyModel, _VariableRowsModel
 
+from mesa.experimental.scenarios import DiskStore
 from mesa.scenarios import (
-    DiskStore,
     RunConfiguration,
     Scenario,
     ScenarioAbortedException,

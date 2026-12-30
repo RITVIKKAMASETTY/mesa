@@ -54,7 +54,8 @@ class ListSignals(SignalType):
         REPLACED: Emitted when an item is replaced/modified in the list.
 
     Examples:
-        >>> from mesa.signals import ObservableList, HasEmitters, ListSignals
+        >>> from mesa.signals import HasEmitters
+        >>> from mesa.experimental.mesa_signals import ObservableList, ListSignals
         >>> class MyModel(HasEmitters):
         ...     items = ObservableList()
         ...     def __init__(self):

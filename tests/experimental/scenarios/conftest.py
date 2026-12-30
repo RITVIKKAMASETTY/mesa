@@ -6,12 +6,8 @@ import pandas as pd
 import pytest
 
 from mesa import Model
-from mesa.scenarios import (
-    DiskStore,
-    RunConfiguration,
-    Scenario,
-    disk_writer,
-)
+from mesa.experimental.scenarios import DiskStore
+from mesa.scenarios import RunConfiguration, Scenario, disk_writer
 from mesa.scenarios.store import InMemoryStore
 
 

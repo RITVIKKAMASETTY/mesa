@@ -10,10 +10,9 @@ import pyarrow as pa
 import pytest
 
 from mesa import Agent, Model
+from mesa.experimental.data_collection import AgentColumn, BaseState
 from mesa.recording import (
-    AgentColumn,
     AgentState,
-    BaseState,
     JSONRecorder,
     ModelState,
     ParquetRecorder,

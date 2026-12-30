@@ -25,9 +25,9 @@ from conftest import (
 )
 
 from mesa import Model
+from mesa.experimental.scenarios import DiskStore
 from mesa.recording import Dataset, Recorder
 from mesa.scenarios import (
-    DiskStore,
     InMemoryStore,
     RunConfiguration,
     Scenario,

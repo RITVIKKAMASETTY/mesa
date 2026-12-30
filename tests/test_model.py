@@ -8,14 +8,11 @@ import numpy as np
 import pytest
 
 from mesa.agent import Agent, AgentSet
+from mesa.experimental.data_collection import AgentColumn
+from mesa.experimental.mesa_signals import computed_property
 from mesa.model import Model
-from mesa.recording import AgentColumn
 from mesa.scenarios import Scenario
-from mesa.signals import (
-    ModelSignals,
-    ObservableSignals,
-    computed_property,
-)
+from mesa.signals import ModelSignals, ObservableSignals
 from mesa.time import EventGeneratorState, Priority, Schedule
 
 

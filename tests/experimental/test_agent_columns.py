@@ -14,11 +14,8 @@ import pandas as pd
 import pytest
 
 from mesa import Agent, Model
-from mesa.recording import (
-    AgentColumn,
-    AgentTable,
-    Recorder,
-)
+from mesa.experimental.data_collection import AgentColumn, AgentTable
+from mesa.recording import Recorder
 from mesa.recording.agent_columns import declared_columns
 
 
