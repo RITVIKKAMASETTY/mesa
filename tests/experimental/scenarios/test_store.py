@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from mesa.experimental.scenarios import (
+from mesa.scenarios import (
     RunConfiguration,
     Scenario,
     ScenarioAbortedException,
@@ -12,8 +12,8 @@ from mesa.experimental.scenarios import (
     ScenarioNotFoundException,
     ScenarioNotReadyException,
 )
-from mesa.experimental.scenarios.exceptions import FailureInfo, FailureOrigin
-from mesa.experimental.scenarios.store import (
+from mesa.scenarios.exceptions import FailureInfo, FailureOrigin
+from mesa.scenarios.store import (
     InMemoryStore,
     RunId,
     Status,

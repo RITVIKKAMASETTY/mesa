@@ -14,7 +14,7 @@ import pytest
 from conftest import _DummyModel
 
 from mesa import Model
-from mesa.experimental.scenarios import (
+from mesa.scenarios import (
     DiskStore,
     FailureOrigin,
     InMemoryStore,
@@ -26,8 +26,8 @@ from mesa.experimental.scenarios import (
     run_scenarios,
     store_metadata,
 )
-from mesa.experimental.scenarios.exceptions import FailureInfo
-from mesa.experimental.scenarios.store import RunId
+from mesa.scenarios.exceptions import FailureInfo
+from mesa.scenarios.store import RunId
 
 
 class _RandomModel(Model):

@@ -1,4 +1,4 @@
-"""Tests for mesa.experimental.scenarios.store_metadata.
+"""Tests for mesa.scenarios.store_metadata.
 
 These tests focus on reading and writing the metadata only. No Store class is involved.
 """
@@ -13,10 +13,10 @@ from enum import Enum, IntEnum, StrEnum
 import numpy as np
 import pytest
 
-from mesa.experimental.scenarios import Scenario
-from mesa.experimental.scenarios.exceptions import FailureInfo, FailureOrigin
-from mesa.experimental.scenarios.store import RunId, Status
-from mesa.experimental.scenarios.store_metadata import (
+from mesa.scenarios import Scenario
+from mesa.scenarios.exceptions import FailureInfo, FailureOrigin
+from mesa.scenarios.store import RunId, Status
+from mesa.scenarios.store_metadata import (
     SCENARIOS_MANIFEST,
     STATUS_LOG,
     STORE_FORMAT_VERSION,

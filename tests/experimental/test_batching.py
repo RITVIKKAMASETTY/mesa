@@ -6,8 +6,8 @@ from unittest.mock import Mock
 import pytest
 
 from mesa import Model
-from mesa.experimental.data_collection import Recorder
-from mesa.experimental.mesa_signals import (
+from mesa.recording import Recorder
+from mesa.signals import (
     ALL,
     HasEmitters,
     ListSignals,
@@ -18,8 +18,8 @@ from mesa.experimental.mesa_signals import (
     aggregate,
     computed_property,
 )
-from mesa.experimental.mesa_signals.batching import _BatchContext
-from mesa.experimental.mesa_signals.signals_util import Message
+from mesa.signals.batching import _BatchContext
+from mesa.signals.signals_util import Message
 
 
 class MyObj(HasEmitters):  # noqa: D101

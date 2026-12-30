@@ -24,9 +24,9 @@ from matplotlib.markers import MarkerStyle
 from PIL import Image
 
 from mesa import Model
+from mesa.continuous_space import ContinuousSpace, ContinuousSpaceAgent
 from mesa.discrete_space import CellAgent, HexGrid
 from mesa.discrete_space.grid import OrthogonalMooreGrid
-from mesa.experimental.continuous_space import ContinuousSpace, ContinuousSpaceAgent
 from mesa.visualization import SpaceRenderer
 from mesa.visualization.backends import (
     AltairBackend,

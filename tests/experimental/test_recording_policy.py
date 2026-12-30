@@ -5,12 +5,12 @@ import math
 
 import pytest
 
-from mesa.experimental.data_collection import (
+from mesa.model import Model
+from mesa.recording import (
     Recorder,
     RecordingPolicy,
 )
-from mesa.experimental.mesa_signals import ModelSignals
-from mesa.model import Model
+from mesa.signals import ModelSignals
 from mesa.time import Schedule
 
 # ============================================================

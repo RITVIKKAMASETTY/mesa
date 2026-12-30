@@ -72,21 +72,21 @@ import pyarrow as pa
 import pyarrow.compute as pc
 import pyarrow.ipc as pa_ipc
 
-from mesa.experimental.scenarios import store_metadata
-from mesa.experimental.scenarios.disk_writer import (
+from mesa.scenarios import store_metadata
+from mesa.scenarios.disk_writer import (
     DiskStreamWriter,
     _close_session_streams,
     _validate_durability,
     _validate_schemas,
 )
-from mesa.experimental.scenarios.exceptions import (
+from mesa.scenarios.exceptions import (
     ScenarioAbortedException,
     ScenarioDataMissingException,
     ScenarioFailedException,
     ScenarioNotFoundException,
     ScenarioNotReadyException,
 )
-from mesa.experimental.scenarios.store import (
+from mesa.scenarios.store import (
     ID_COLUMNS,
     RunId,
     RunRecord,
@@ -95,10 +95,10 @@ from mesa.experimental.scenarios.store import (
 )
 
 if TYPE_CHECKING:
-    from mesa.experimental.scenarios.exceptions import FailureInfo
-    from mesa.experimental.scenarios.runner import RunConfiguration
-    from mesa.experimental.scenarios.scenario import Scenario
-    from mesa.experimental.scenarios.store import Reference
+    from mesa.scenarios.exceptions import FailureInfo
+    from mesa.scenarios.runner import RunConfiguration
+    from mesa.scenarios.scenario import Scenario
+    from mesa.scenarios.store import Reference
 
 
 def _new_session() -> str:

@@ -3,8 +3,8 @@
 import numpy as np
 
 from mesa import Model
+from mesa.continuous_space import ContinuousSpace
 from mesa.examples.basic.boid_flockers.agents import Boid
-from mesa.experimental.continuous_space import ContinuousSpace
 
 
 def test_isolated_boid_moves_with_default_direction():

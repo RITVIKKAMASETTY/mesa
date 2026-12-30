@@ -8,9 +8,9 @@ Uses numpy arrays to represent vectors.
 import numpy as np
 
 from mesa import Model
+from mesa.continuous_space import ContinuousSpace
 from mesa.examples.basic.boid_flockers.agents import Boid
-from mesa.experimental.continuous_space import ContinuousSpace
-from mesa.experimental.scenarios import Scenario
+from mesa.scenarios import Scenario
 
 
 class BoidsScenario(Scenario):

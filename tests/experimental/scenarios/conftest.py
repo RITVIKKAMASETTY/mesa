@@ -1,4 +1,4 @@
-"""Shared fixtures and dummy Model/Store helpers for mesa.experimental.scenarios tests."""
+"""Shared fixtures and dummy Model/Store helpers for mesa.scenarios tests."""
 
 from concurrent.futures import ProcessPoolExecutor
 
@@ -6,13 +6,13 @@ import pandas as pd
 import pytest
 
 from mesa import Model
-from mesa.experimental.scenarios import (
+from mesa.scenarios import (
     DiskStore,
     RunConfiguration,
     Scenario,
     disk_writer,
 )
-from mesa.experimental.scenarios.store import InMemoryStore
+from mesa.scenarios.store import InMemoryStore
 
 
 @pytest.fixture(autouse=True)

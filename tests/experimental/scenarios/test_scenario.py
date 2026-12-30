@@ -16,8 +16,8 @@ import pytest
 import scipy.stats.qmc as qmc
 
 from mesa import Agent, Model
-from mesa.experimental.scenarios import Scenario, rescale_samples
-from mesa.experimental.scenarios.scenario import PARENT_REPLICATION_ID
+from mesa.scenarios import Scenario, rescale_samples
+from mesa.scenarios.scenario import PARENT_REPLICATION_ID
 
 
 def test_scenario():

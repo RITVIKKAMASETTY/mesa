@@ -35,13 +35,13 @@ from enum import Enum
 from pathlib import Path
 from typing import TYPE_CHECKING, Any, NamedTuple
 
-from mesa.experimental.scenarios.exceptions import FailureInfo, FailureOrigin
-from mesa.experimental.scenarios.store import RunId, Status
+from mesa.scenarios.exceptions import FailureInfo, FailureOrigin
+from mesa.scenarios.store import RunId, Status
 from mesa.utils import convert_numpy_scalar
 
 if TYPE_CHECKING:
     from mesa import Model
-    from mesa.experimental.scenarios.scenario import Scenario
+    from mesa.scenarios.scenario import Scenario
 
 #: Bump on any change to file layout, filename conventions, or the schema of
 #: the files below. ``DiskStore.from_directory`` refuses other versions.

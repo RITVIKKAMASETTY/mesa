@@ -9,7 +9,7 @@ from typing import TYPE_CHECKING, Any, Protocol, runtime_checkable
 
 import pandas as pd
 
-from mesa.experimental.scenarios.exceptions import (
+from mesa.scenarios.exceptions import (
     ScenarioAbortedException,
     ScenarioFailedException,
     ScenarioNotFoundException,
@@ -17,9 +17,9 @@ from mesa.experimental.scenarios.exceptions import (
 )
 
 if TYPE_CHECKING:
-    from mesa.experimental.scenarios.exceptions import FailureInfo
-    from mesa.experimental.scenarios.runner import RunConfiguration
-    from mesa.experimental.scenarios.scenario import Scenario
+    from mesa.scenarios.exceptions import FailureInfo
+    from mesa.scenarios.runner import RunConfiguration
+    from mesa.scenarios.scenario import Scenario
 
 
 class Status(Enum):

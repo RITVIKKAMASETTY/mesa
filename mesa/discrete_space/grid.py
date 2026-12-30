@@ -29,7 +29,7 @@ from mesa.exceptions import SpaceException
 from mesa.utils import FLOAT_TYPES, INT_TYPES, normalize_count
 
 if TYPE_CHECKING:
-    from mesa.experimental.continuous_space import ContinuousSpace
+    from mesa.continuous_space import ContinuousSpace
 
 T = TypeVar("T", bound="GridCell")
 

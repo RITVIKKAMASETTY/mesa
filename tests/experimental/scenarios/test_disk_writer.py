@@ -8,13 +8,13 @@ import pyarrow as pa
 import pyarrow.ipc
 import pytest
 
-from mesa.experimental.scenarios import disk_writer
-from mesa.experimental.scenarios.disk_writer import (
+from mesa.scenarios import disk_writer
+from mesa.scenarios.disk_writer import (
     DiskReference,
     DiskStreamWriter,
     _validate_schemas,
 )
-from mesa.experimental.scenarios.store import RunId
+from mesa.scenarios.store import RunId
 
 
 def test_to_reference_rejects_unsafe_output_name(tmp_path):
@@ -382,7 +382,7 @@ def test_fsync_durability_syncs_the_data_and_new_directory_entries(tmp_path, moc
 def test_failed_directory_sync_leaves_no_stream_behind(tmp_path, mocker):
     """If syncing the directories fails, the next run opens and syncs a new file."""
     sync = mocker.patch(
-        "mesa.experimental.scenarios.disk_writer._fsync_directory",
+        "mesa.scenarios.disk_writer._fsync_directory",
         side_effect=[OSError("sync failed"), None, None],
     )
     mocker.patch("os.fsync")

@@ -37,9 +37,9 @@ from typing import TYPE_CHECKING, Any
 import pandas as pd
 import pyarrow as pa
 
-from mesa.experimental.data_collection.recording_policy import RecordingPolicy
-from mesa.experimental.data_collection.snapshot import TIME_FIELD, Snapshot
-from mesa.experimental.mesa_signals import ModelSignals, ObservableSignals
+from mesa.recording.recording_policy import RecordingPolicy
+from mesa.recording.snapshot import TIME_FIELD, Snapshot
+from mesa.signals import ModelSignals, ObservableSignals
 
 if TYPE_CHECKING:
     from mesa import Model

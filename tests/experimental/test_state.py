@@ -8,7 +8,7 @@ import pyarrow as pa
 import pytest
 
 from mesa import Agent, Model
-from mesa.experimental.data_collection import (
+from mesa.recording import (
     AgentColumn,
     AgentState,
     ModelState,
@@ -16,7 +16,7 @@ from mesa.experimental.data_collection import (
     StateRegistry,
     TableState,
 )
-from mesa.experimental.data_collection.state import State
+from mesa.recording.state import State
 from mesa.time import Schedule
 
 

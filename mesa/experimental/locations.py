@@ -44,8 +44,8 @@ from mesa.discrete_space.cell_agent import HasCell
 
 if TYPE_CHECKING:
     from mesa.agent import Agent
+    from mesa.continuous_space import ContinuousSpace
     from mesa.discrete_space import Cell
-    from mesa.experimental.continuous_space import ContinuousSpace
 
 __all__ = ["CellLocation", "ContinuousLocation"]
 

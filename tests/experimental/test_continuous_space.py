@@ -8,7 +8,7 @@ import numpy as np
 import pytest
 
 from mesa import Agent, Model
-from mesa.experimental.continuous_space import ContinuousSpace, ContinuousSpaceAgent
+from mesa.continuous_space import ContinuousSpace, ContinuousSpaceAgent
 
 
 def test_continuous_space():

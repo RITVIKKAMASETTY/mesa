@@ -11,12 +11,12 @@ This namespace contains experimental features. These are under development, and 
 ## Continuous Space
 
 ```{eval-rst}
-.. automodule:: experimental.continuous_space.continuous_space
+.. automodule:: continuous_space.continuous_space
    :members:
 ```
 
 ```{eval-rst}
-.. automodule:: experimental.continuous_space.continuous_space_agents
+.. automodule:: continuous_space.continuous_space_agents
    :members:
 ```
 
@@ -169,7 +169,7 @@ A `Recorder` can keep only the last snapshots of each dataset with `window_size`
 The final state is recorded when the run is stopped with `model.stop()`, if that time is a recording time. This is the same for every kind of state. To also keep the state of a run that stops between two recording times, let the model record when it sends the `RUN_ENDED` signal. This also works with `run_scenarios`:
 
 ```python
-from mesa.experimental.mesa_signals import ModelSignals
+from mesa.signals import ModelSignals
 
 
 class MyModel(Model):
@@ -207,17 +207,17 @@ recorder.record_now("peaks")
 ## Scenarios
 
 ```{eval-rst}
-.. automodule:: experimental.scenarios.scenario
+.. automodule:: scenarios.scenario
    :members:
 ```
 
 ```{eval-rst}
-.. automodule:: experimental.scenarios.runner
+.. automodule:: scenarios.runner
    :members:
 ```
 
 ```{eval-rst}
-.. automodule:: experimental.scenarios.disk_store
+.. automodule:: scenarios.disk_store
    :members:
 ```
 
@@ -288,7 +288,7 @@ Removing an agent does not unsubscribe its handlers. A handler keeps running for
 
 ```python
 from mesa import Agent
-from mesa.experimental.mesa_signals import ObservableSignals
+from mesa.signals import ObservableSignals
 
 
 class Sheep(Agent):
@@ -305,28 +305,28 @@ class Sheep(Agent):
 ```
 
 ```{eval-rst}
-.. autoclass:: experimental.mesa_signals.Observable
+.. autoclass:: signals.Observable
 
-.. autoclass:: experimental.mesa_signals.HasEmitters
+.. autoclass:: signals.HasEmitters
    :members: observe, unobserve, observe_class, unobserve_class, clear_all_subscriptions, clear_all_class_subscriptions, notify, batch, suppress, peek
 
-.. autofunction:: experimental.mesa_signals.computed_property
+.. autofunction:: signals.computed_property
 
-.. autoclass:: experimental.mesa_signals.ObservableList
+.. autoclass:: signals.ObservableList
 
-.. autofunction:: experimental.mesa_signals.emit
+.. autofunction:: signals.emit
 
-.. autoclass:: experimental.mesa_signals.Message
+.. autoclass:: signals.Message
 
-.. autoclass:: experimental.mesa_signals.ObservableSignals
+.. autoclass:: signals.ObservableSignals
 
-.. autoclass:: experimental.mesa_signals.ListSignals
+.. autoclass:: signals.ListSignals
 
-.. autoclass:: experimental.mesa_signals.ModelSignals
+.. autoclass:: signals.ModelSignals
    :members:
    :undoc-members:
 
-.. autoclass:: experimental.mesa_signals.SignalType
+.. autoclass:: signals.SignalType
 
-.. autofunction:: experimental.mesa_signals.aggregate
+.. autofunction:: signals.aggregate
 ```

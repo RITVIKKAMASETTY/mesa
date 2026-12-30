@@ -114,7 +114,7 @@ In a grid and a `VoronoiGrid`, the layer index is the same as the coordinate of 
 For models requiring continuous movement:
 
 ```python
-from mesa.experimental.continuous_space import ContinuousSpace, ContinuousSpaceAgent
+from mesa.continuous_space import ContinuousSpace, ContinuousSpaceAgent
 
 # Create a continuous space
 space = ContinuousSpace([[0, x_max], [0, y_max]], torus=True, random=model.random)
@@ -126,7 +126,7 @@ agent = ContinuousSpaceAgent(model, space, position=(x, y))
 agent.position = (new_x, new_y)
 ```
 
-> **Note:** The legacy `mesa.space` module (including `MultiGrid`, `SingleGrid`, `ContinuousSpace`, etc.) has been removed. Use `mesa.discrete_space` and `mesa.experimental.continuous_space` instead.
+> **Note:** The legacy `mesa.space` module (including `MultiGrid`, `SingleGrid`, `ContinuousSpace`, etc.) has been removed. Use `mesa.discrete_space` and `mesa.continuous_space` instead.
 
 ### Time Advancement and Agent Activation
 

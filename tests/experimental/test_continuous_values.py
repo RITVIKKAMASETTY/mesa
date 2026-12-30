@@ -11,7 +11,7 @@ import pytest
 
 from mesa import Agent, Model
 from mesa.experimental.continuous_values import ContinuousValue
-from mesa.experimental.mesa_signals import ModelSignals
+from mesa.signals import ModelSignals
 
 
 class Sheep(Agent):

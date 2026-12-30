@@ -17,6 +17,7 @@ from PIL import Image
 
 import mesa
 from mesa import Agent
+from mesa.continuous_space import ContinuousSpace, ContinuousSpaceAgent
 from mesa.discrete_space import (
     CellAgent,
     HexGrid,
@@ -25,7 +26,6 @@ from mesa.discrete_space import (
     OrthogonalMooreGrid,
     VoronoiGrid,
 )
-from mesa.experimental.continuous_space import ContinuousSpace, ContinuousSpaceAgent
 from mesa.experimental.locations import CellLocation, ContinuousLocation
 from mesa.visualization.backends import altair_backend, matplotlib_backend
 from mesa.visualization.components import AgentPortrayalStyle, PropertyLayerStyle

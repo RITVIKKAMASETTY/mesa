@@ -11,11 +11,11 @@ import pytest
 
 from mesa.agent import Agent
 from mesa.agentset import AgentSet
+from mesa.continuous_space import ContinuousSpace, ContinuousSpaceAgent
 from mesa.discrete_space import CellAgent, FixedAgent, OrthogonalMooreGrid
-from mesa.experimental.continuous_space import ContinuousSpace, ContinuousSpaceAgent
-from mesa.experimental.data_collection import AgentColumn
-from mesa.experimental.mesa_signals import ModelSignals
 from mesa.model import Model
+from mesa.recording import AgentColumn
+from mesa.signals import ModelSignals
 
 
 class AgentTest(Agent):

@@ -14,7 +14,7 @@ import pyarrow.ipc
 import pytest
 from conftest import _ConditionalConfig, _DummyModel, _VariableRowsModel
 
-from mesa.experimental.scenarios import (
+from mesa.scenarios import (
     DiskStore,
     RunConfiguration,
     Scenario,
@@ -26,9 +26,9 @@ from mesa.experimental.scenarios import (
     run_scenarios,
     store_metadata,
 )
-from mesa.experimental.scenarios.disk_writer import DiskReference, DiskStreamWriter
-from mesa.experimental.scenarios.exceptions import FailureInfo, FailureOrigin
-from mesa.experimental.scenarios.store import RunId, Status
+from mesa.scenarios.disk_writer import DiskReference, DiskStreamWriter
+from mesa.scenarios.exceptions import FailureInfo, FailureOrigin
+from mesa.scenarios.store import RunId, Status
 
 
 def _write_worker_file(directory: Path, filename: str, table: pa.Table) -> None:

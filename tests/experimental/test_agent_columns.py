@@ -14,12 +14,12 @@ import pandas as pd
 import pytest
 
 from mesa import Agent, Model
-from mesa.experimental.data_collection import (
+from mesa.recording import (
     AgentColumn,
     AgentTable,
     Recorder,
 )
-from mesa.experimental.data_collection.agent_columns import declared_columns
+from mesa.recording.agent_columns import declared_columns
 
 
 class _Forager(Agent):

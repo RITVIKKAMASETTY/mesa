@@ -10,7 +10,7 @@ import pyarrow as pa
 import pytest
 
 from mesa import Agent, Model
-from mesa.experimental.data_collection import (
+from mesa.recording import (
     AgentColumn,
     AgentState,
     BaseState,
@@ -21,7 +21,7 @@ from mesa.experimental.data_collection import (
     SQLRecorder,
     TableState,
 )
-from mesa.experimental.data_collection.snapshot import (
+from mesa.recording.snapshot import (
     ColumnTypeError,
     is_plain_value,
     to_arrow_array,

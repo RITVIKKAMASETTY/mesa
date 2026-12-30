@@ -12,17 +12,17 @@ import pyarrow as pa
 
 from mesa.agent import Agent
 from mesa.agentset import AbstractAgentSet
-from mesa.experimental.data_collection.agent_columns import (
+from mesa.recording.agent_columns import (
     AgentTables,
     _check_rows,
     declared_columns,
 )
-from mesa.experimental.data_collection.recording_policy import (
+from mesa.recording.recording_policy import (
     TIME_TOLERANCE,
     find_first_index,
     find_grid_time,
 )
-from mesa.experimental.data_collection.snapshot import (
+from mesa.recording.snapshot import (
     TIME_FIELD,
     ColumnTypeError,
     Snapshot,
@@ -31,7 +31,7 @@ from mesa.experimental.data_collection.snapshot import (
     to_arrow_schema,
     to_arrow_type,
 )
-from mesa.experimental.scenarios.store import ID_COLUMNS
+from mesa.scenarios.store import ID_COLUMNS
 from mesa.time.events import Schedule, check_interval
 
 if TYPE_CHECKING:

@@ -15,7 +15,7 @@ from typing import TYPE_CHECKING, Any
 import numpy as np
 import pandas as pd
 
-from mesa.experimental.scenarios.exceptions import (
+from mesa.scenarios.exceptions import (
     FailureInfo,
     FailureOrigin,
     ModelInstantiationException,
@@ -24,15 +24,15 @@ from mesa.experimental.scenarios.exceptions import (
     RunStageException,
     TooManyFailuresException,
 )
-from mesa.experimental.scenarios.store import InMemoryStore, RunId
+from mesa.scenarios.store import InMemoryStore, RunId
 from mesa.utils import convert_numpy_scalar, normalize_count, resolve_at_most
 
 if TYPE_CHECKING:
     from concurrent.futures import Executor, Future
 
-    from mesa.experimental.scenarios import Scenario
-    from mesa.experimental.scenarios.store import Reference, Store, Writer
     from mesa.model import Model
+    from mesa.scenarios import Scenario
+    from mesa.scenarios.store import Reference, Store, Writer
 
 
 def _describe_value(value: Any) -> Any:

@@ -15,6 +15,7 @@ import numpy as np
 import pytest
 
 from mesa import Model
+from mesa.continuous_space import ContinuousSpace
 from mesa.discrete_space import (
     Cell,
     CellAgent,
@@ -41,7 +42,6 @@ from mesa.exceptions import (
     ConnectionMissingException,
     SpaceException,
 )
-from mesa.experimental.continuous_space import ContinuousSpace
 
 
 @pytest.mark.parametrize("torus", [False, True])

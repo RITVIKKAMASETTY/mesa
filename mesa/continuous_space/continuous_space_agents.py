@@ -7,7 +7,7 @@ from typing import TYPE_CHECKING
 import numpy as np
 
 from mesa.agent import Agent
-from mesa.experimental.continuous_space import ContinuousSpace
+from mesa.continuous_space import ContinuousSpace
 
 if TYPE_CHECKING:
     from mesa.model import Model

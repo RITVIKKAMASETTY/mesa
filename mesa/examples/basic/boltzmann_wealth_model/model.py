@@ -11,8 +11,8 @@ from mesa import Model
 from mesa.datacollection import DataCollector
 from mesa.discrete_space import OrthogonalMooreGrid
 from mesa.examples.basic.boltzmann_wealth_model.agents import MoneyAgent
-from mesa.experimental.data_collection import Recorder
-from mesa.experimental.scenarios import Scenario
+from mesa.recording import Recorder
+from mesa.scenarios import Scenario
 
 
 class BoltzmannScenario(Scenario):

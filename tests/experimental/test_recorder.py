@@ -21,7 +21,8 @@ import pyarrow.parquet as pq
 import pytest
 
 from mesa.agent import Agent
-from mesa.experimental.data_collection import (
+from mesa.model import Model
+from mesa.recording import (
     AgentColumn,
     BaseState,
     JSONRecorder,
@@ -30,9 +31,8 @@ from mesa.experimental.data_collection import (
     RecordingPolicy,
     SQLRecorder,
 )
-from mesa.experimental.data_collection.recorders import _JSONFile
-from mesa.experimental.mesa_signals import ModelSignals, ObservableSignals
-from mesa.model import Model
+from mesa.recording.recorders import _JSONFile
+from mesa.signals import ModelSignals, ObservableSignals
 from mesa.time import Schedule
 
 
@@ -688,7 +688,7 @@ def test_file_recorders_write_buffers_at_exit(tmp_path, recorder):
         import sys
 
         from mesa import Agent, Model
-        from mesa.experimental.data_collection import {recorder}
+        from mesa.recording import {recorder}
 
         # Not imported yet, as with older pandas: the write at exit must not need it
         sys.modules.pop("concurrent.futures.thread", None)
@@ -1324,7 +1324,7 @@ def _recorder_for(kind, model, tmp_path):
 @pytest.mark.parametrize("kind", RECORDER_KINDS)
 def test_stop_before_time_advances(tmp_path, kind):
     """Discard the announced advance and record the state at the actual stop."""
-    from mesa.experimental.mesa_signals import ModelSignals  # noqa: PLC0415
+    from mesa.signals import ModelSignals  # noqa: PLC0415
 
     model = MockModel()
     recorder = _recorder_for(kind, model, tmp_path)
@@ -2172,7 +2172,7 @@ def test_parquet_recorder_waits_for_a_file_that_is_being_read(
             raise PermissionError("the file is open")
         replace(source, target)
 
-    module = "mesa.experimental.data_collection.recorders"
+    module = "mesa.recording.recorders"
     monkeypatch.setattr(f"{module}.os.replace", refuse)
     monkeypatch.setattr(f"{module}.monotonic", lambda: clock[0])
     monkeypatch.setattr(

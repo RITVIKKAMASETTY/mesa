@@ -14,7 +14,7 @@ import pytest
 from mesa import Agent, Model
 from mesa.experimental.actions import Action, ActionState, HasActions
 from mesa.experimental.actions.actions import _FINAL_STATES as _FINAL
-from mesa.experimental.mesa_signals import HasEmitters, ModelSignals
+from mesa.signals import HasEmitters, ModelSignals
 from mesa.time import Priority
 
 # --- Helpers ---

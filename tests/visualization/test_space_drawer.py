@@ -18,16 +18,16 @@ from matplotlib.colors import to_hex
 from matplotlib.figure import Figure
 
 from mesa import Model
+from mesa.continuous_space import (
+    ContinuousSpace,
+    ContinuousSpaceAgent,
+)
 from mesa.discrete_space import (
     CellAgent,
     HexGrid,
     Network,
     OrthogonalMooreGrid,
     VoronoiGrid,
-)
-from mesa.experimental.continuous_space import (
-    ContinuousSpace,
-    ContinuousSpaceAgent,
 )
 from mesa.visualization import SpaceRenderer
 from mesa.visualization.components import AgentPortrayalStyle

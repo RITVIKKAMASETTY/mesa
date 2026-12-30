@@ -8,6 +8,7 @@ import numpy as np
 import pytest
 
 from mesa import Agent, Model
+from mesa.continuous_space import ContinuousSpace, ContinuousSpaceAgent
 from mesa.discrete_space import (
     CellAgent,
     FixedAgent,
@@ -16,7 +17,6 @@ from mesa.discrete_space import (
     OrthogonalMooreGrid,
 )
 from mesa.exceptions import CellFullException
-from mesa.experimental.continuous_space import ContinuousSpace, ContinuousSpaceAgent
 from mesa.experimental.locations import CellLocation, ContinuousLocation
 
 

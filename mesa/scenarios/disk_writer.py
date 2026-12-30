@@ -146,8 +146,8 @@ import pandas as pd
 import pyarrow as pa
 import pyarrow.ipc
 
-from mesa.experimental.data_collection.baserecorder import check_dataset_name
-from mesa.experimental.scenarios.store import RunId
+from mesa.recording.baserecorder import check_dataset_name
+from mesa.scenarios.store import RunId
 
 if TYPE_CHECKING:
     from collections.abc import Iterable

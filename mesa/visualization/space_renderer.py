@@ -19,12 +19,12 @@ import altair as alt
 import pandas as pd
 
 import mesa
+from mesa.continuous_space import ContinuousSpace
 from mesa.discrete_space import (
     OrthogonalMooreGrid,
     OrthogonalVonNeumannGrid,
     VoronoiGrid,
 )
-from mesa.experimental.continuous_space import ContinuousSpace
 from mesa.visualization.backends import AltairBackend, MatplotlibBackend
 from mesa.visualization.space_drawers import (
     ContinuousSpaceDrawer,
@@ -128,7 +128,7 @@ class SpaceRenderer:
             return OrthogonalSpaceDrawer(self.space)
         elif isinstance(
             self.space,
-            mesa.experimental.continuous_space.ContinuousSpace,
+            mesa.continuous_space.ContinuousSpace,
         ):
             return ContinuousSpaceDrawer(self.space)
         elif isinstance(self.space, VoronoiGrid):

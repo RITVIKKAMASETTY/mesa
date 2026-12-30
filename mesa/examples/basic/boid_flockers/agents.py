@@ -6,7 +6,7 @@ of flocking behavior.
 
 import numpy as np
 
-from mesa.experimental.continuous_space import ContinuousSpaceAgent
+from mesa.continuous_space import ContinuousSpaceAgent
 
 
 class Boid(ContinuousSpaceAgent):

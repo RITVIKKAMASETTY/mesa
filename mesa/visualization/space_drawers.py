@@ -19,12 +19,12 @@ from matplotlib.spines import Spine
 from matplotlib.ticker import MaxNLocator
 
 import mesa
+from mesa.continuous_space import ContinuousSpace
 from mesa.discrete_space import (
     OrthogonalMooreGrid,
     OrthogonalVonNeumannGrid,
     VoronoiGrid,
 )
-from mesa.experimental.continuous_space import ContinuousSpace
 from mesa.utils import INT_TYPES
 from mesa.visualization.utils import (
     _POINTS_TO_PIXELS,
