@@ -1,5 +1,6 @@
 # Visualization
 
+> **Note:** SolaraViz is experimental. Its API can still change in a minor release.
 
 ⚠️ **Important note for SolaraViz users**
 

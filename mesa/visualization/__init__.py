@@ -1,7 +1,7 @@
 """Solara based visualization for Mesa models.
 
 .. note::
-    SolaraViz is experimental and still in active development in Mesa 3.x. While we attempt to minimize them, there might be API breaking changes in minor releases.
+    SolaraViz is experimental. Its API can still change in a minor release.
 
 """
 
